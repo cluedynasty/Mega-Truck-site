@@ -1,0 +1,132 @@
+/* text color */
+.text-primary{
+    color: #28aeee;
+}
+
+.text-secondary{
+    color: #9db416;
+}
+
+/* Butont */
+.btn{
+    cursor: pointer;
+    display: inline-block;
+    padding: 10px 30px;
+    color: #fff;
+    background-color: #9db416;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    opacity: 0.9;
+}
+
+
+.btn-primary{
+   background: #9db416; 
+   color: #fff;
+}
+.btn-secondary{
+   background: #28aeee; 
+   color: #fff;
+    cursor: pointer;
+    display: inline-block;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn-secondary:hover{
+    background-color: #9db410;
+    color: #fefefe;
+}
+
+.btn-dark{
+   background: #9db416; 
+   color: #fefefe;
+   
+}
+.btn-light{
+   background: #28aeee; 
+   color: #fff;
+   padding: 12px 0;
+   margin-top: 10px;
+   width: 100%;
+   border-radius: 6px;
+}
+
+.btn-light:hover{
+    background-color: #28aeee;
+    color: #fefefe;
+}
+
+.btn-lit{
+    background-color: #28aeee;
+    color: #fefefe;
+}
+
+.btn-lite{
+    color: #9db410;
+}
+
+/* Flex Items */
+.flex-items{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    text-align: center;
+    height: 100%;
+}
+
+.flex-items >div{
+    padding: 20px;
+}
+
+/* flex columns */
+.flex-columns .row{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.flex-columns .column{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 100%;
+    flex: 1;
+}
+
+.flex-columns .column .column-1,
+.flex-columns .column .column-2
+{
+    height: 100%;
+}
+
+.flex-columns img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.flex-columns .column-2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 30px;
+}
+
+.flex-columns h2{
+    font-size: 40px;
+    font-weight: 100;
+}
+
+.flex-columns h4{
+  margin-bottom: 10px; 
+}
+
+.flex-columns p{
+    margin: 20px 0;
+}
